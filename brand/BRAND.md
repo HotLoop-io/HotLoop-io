@@ -13,7 +13,7 @@ copies by hand.
 ## The names
 
 The brand is **HotLoop**. The products are **HotLoop IoT**, **HotLoop Edge**,
-**HotLoop Gateway**, **HotLoop Edge Relay** and **HotLoop Flow**. On second
+**HotLoop Gateway**, **HotLoop Relay** and **HotLoop Flow**. On second
 reference inside a page about one of them, the short name ("Edge", "Flow") is
 fine.
 
